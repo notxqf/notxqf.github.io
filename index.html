@@ -8,6 +8,13 @@ layout: default
 <h2>Projects</h2>
 <ul class="projects">
 {% for p in site.projects %}
-  <li><a href="{{ p.url | relative_url }}"><strong>{{ p.title }}</strong><span>{{ p.summary }}</span></a></li>
+  <li><a class="card" href="{{ p.url | relative_url }}">
+    <div class="cover">{% if p.image %}<img src="{{ p.image | relative_url }}" alt="" loading="lazy">{% endif %}</div>
+    <div class="body">
+      <strong>{{ p.title }}</strong>
+      <span>{{ p.summary }}</span>
+      <div class="tags">{% for t in p.tags %}<em>{{ t }}</em>{% endfor %}</div>
+    </div>
+  </a></li>
 {% endfor %}
 </ul>
