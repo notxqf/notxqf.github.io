@@ -1,0 +1,15 @@
+title: xqf
+tagline: I have lost myself in the abyss
+url: https://notxqf.github.io
+links:
+  GitHub: https://github.com/notxqf
+  Instagram: https://www.instagram.com/notxqf
+  Facebook: https://facebook.com/notxqf
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+exclude: [README.md, project-template.md]
