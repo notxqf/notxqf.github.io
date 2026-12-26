@@ -1,0 +1,23 @@
+:root{color-scheme:dark;--deep:#050a14;--shelf:#0e1a2e;--text:#dce6f5;--dim:#8294b0;--glow:#7fb4ff}
+*{box-sizing:border-box}
+html{background:var(--deep)}
+body{margin:0;min-height:100vh;color:var(--text);font:1rem/1.65 "Instrument Sans",system-ui,sans-serif;background:linear-gradient(var(--shelf),var(--deep) 75vh) no-repeat}
+main,footer{max-width:40rem;margin:auto;padding:0 1.25rem}
+a{color:var(--glow)}
+a:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+h1{font:800 clamp(2.2rem,11vw,4rem)/1.1 Syne,sans-serif;margin:3rem 0 .5rem;overflow-wrap:anywhere}
+h2{font:700 1.3rem Syne,sans-serif;margin-top:2.5rem}
+.hero{padding:14vh 0 8vh}
+.hero h1{font-size:clamp(5rem,32vw,11rem);margin:0;background:linear-gradient(var(--text) 30%,var(--shelf));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p,.lead{color:var(--dim);font-size:1.15rem}
+.projects{list-style:none;padding:0}
+.projects a{display:block;padding:1.1rem 0;border-top:1px solid #1d2c47;text-decoration:none;color:var(--text)}
+.projects span{display:block;color:var(--dim)}
+.projects a:hover strong{color:var(--glow)}
+nav{padding-top:1.5rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.button{padding:.7rem 1.2rem;border:1px solid var(--glow);border-radius:6px;background:var(--glow);color:var(--deep);font-weight:600;text-decoration:none}
+.ghost{background:none;color:var(--glow)}
+article img{max-width:100%}
+article pre{overflow-x:auto}
+footer{display:flex;flex-wrap:wrap;gap:1.25rem;padding-block:4rem 2rem}
